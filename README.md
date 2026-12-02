@@ -12,7 +12,7 @@ Está pensado para quienes estamos acostumbrados a administrar equipos MikroTik 
 
 Incluye la **versión clásica y la versión actual de WinBox**, para que puedas elegir la que prefieras.
 
-[Descargas](#descargas) · [Capturas](#capturas-de-pantalla) · [Reportar un problema](https://github.com/isaacmares/DroidBox/issues)
+[Descargas](#descargas) · [Capturas](#capturas-de-pantalla) · [Reportar un problema](https://github.com/isaacmares/DroidBox-Winbox/issues)
 
 ## ¿Por qué nació DroidBox?
 
@@ -80,11 +80,11 @@ El rendimiento y la compatibilidad dependen del dispositivo y de la versión uti
 
 Consulta las versiones publicadas, sus archivos de instalación y las notas de cada actualización en la sección de Releases.
 
-**[Ver versiones y descargar DroidBox](https://github.com/isaacmares/DroidBox/releases)**
+**[Ver versiones y descargar DroidBox](https://github.com/isaacmares/DroidBox-Winbox/releases)**
 
  ## Instalación
 
-1. Descarga el archivo APK desde [Releases](https://github.com/isaacmares/DroidBox/releases).
+1. Descarga el archivo APK desde [Releases](https://github.com/isaacmares/DroidBox-Winbox/releases).
 2. Abre el archivo en tu dispositivo Android.
 3. Si Android lo solicita, permite la instalación desde la aplicación con la que abriste el APK.
 4. Completa la instalación y abre **DroidBox**.
@@ -108,7 +108,7 @@ Para reportar un problema, incluye:
 - Descripción del problema y pasos para reproducirlo.
 - Capturas del error, si ayudan a explicarlo.
 
-**[Reportar un problema o proponer una mejora](https://github.com/isaacmares/DroidBox/issues)**
+**[Reportar un problema o proponer una mejora](https://github.com/isaacmares/DroidBox-Winbox/issues)**
 
 ## Créditos y agradecimientos
 
